@@ -1,0 +1,96 @@
+PS C:\Users\Dark-Vista\PvPCorePlus> .\gradlew.bat build --info
+Initialized native services in: C:\Users\Dark-Vista\.gradle\native
+Initialized jansi services in: C:\Users\Dark-Vista\.gradle\native
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot, JAVA_VERSION=17.0.16, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.16+8, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.16+8, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Found daemon DaemonInfo{pid=23040, address=[d7dbff81-e6cf-45a2-81c5-987ff57cdcc4 port:62523, addresses:[/127.0.0.1]], state=Idle, lastBusy=1755870260093, context=DefaultDaemonContext[uid=5793ca60-46ff-4ffe-84b6-0a26edefdbe7,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=23040,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1G,-Dfile.encoding=UTF-8,-Duser.country=DE,-Duser.language=de,-Duser.variant]} however its context does not match the desired criteria.
+At least one daemon option is different.
+Wanted: DefaultDaemonContext[uid=null,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=23160,idleTimeout=null,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1G,-Dfile.encoding=windows-1252,-Duser.country=DE,-Duser.language=de,-Duser.variant]
+Actual: DefaultDaemonContext[uid=5793ca60-46ff-4ffe-84b6-0a26edefdbe7,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=23040,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1G,-Dfile.encoding=UTF-8,-Duser.country=DE,-Duser.language=de,-Duser.variant]
+
+  Looking for a different daemon...
+Found daemon DaemonInfo{pid=6800, address=[332cefa0-e735-4351-9768-b85369917bd4 port:62620, addresses:[/127.0.0.1]], state=Idle, lastBusy=1755866136651, context=DefaultDaemonContext[uid=b7343a4c-c850-44e9-913b-89a7053107b6,javaHome=C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=6800,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Dfile.encoding=UTF-8,-Duser.country=DE,-Duser.language=de,-Duser.variant]} however its context does not match the desired criteria.
+Java home is different.
+Wanted: DefaultDaemonContext[uid=null,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=23160,idleTimeout=null,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1G,-Dfile.encoding=windows-1252,-Duser.country=DE,-Duser.language=de,-Duser.variant]
+Actual: DefaultDaemonContext[uid=b7343a4c-c850-44e9-913b-89a7053107b6,javaHome=C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot,daemonRegistryDir=C:\Users\Dark-Vista\.gradle\daemon,pid=6800,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Dfile.encoding=UTF-8,-Duser.country=DE,-Duser.language=de,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 15188). The daemon log file: C:\Users\Dark-Vista\.gradle\daemon\8.5\daemon-15188.out.log
+Starting 49th build in daemon [uptime: 2 hrs 39 mins 33.757 secs, performance: 99%, GC rate: 0.00/s, heap usage: 8% of 1 GiB]
+Using 12 worker leases.
+Now considering [C:\Users\Dark-Vista\PvPCorePlus] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\Dark-Vista\PvPCorePlus\settings.gradle'.
+Projects loaded. Root project using build file 'C:\Users\Dark-Vista\PvPCorePlus\build.gradle'.
+Included projects: [root project 'PvPCorePlus']
+
+> Configure project :
+Evaluating root project 'PvPCorePlus' using build file 'C:\Users\Dark-Vista\PvPCorePlus\build.gradle'.
+Fabric Loom: 1.5.7
+(kotlinx.metadata.jvm.KotlinClassMetadata) with version (0.8.0-1.9.21-38) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-metadata-jvm/0.8.0/e8059fc44c92bf2c36dda8aa429b96fb9e03d3e8/kotlinx-metadata-jvm-0.8.0.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.6) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.6/aa205cf0a06dbd8e04ece91c0b37c3f5d567546a/asm-9.6.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.6) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.6/9ce6c7b174bd997fc2552dff47964546bd7a5ec3/asm-analysis-9.6.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.6) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.6/f1a9e5508eff490744144565c47326c8648be309/asm-commons-9.6.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.6) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.6/c0cdda9d211e965d2a4448aa3fd86110f2f8c2de/asm-tree-9.6.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.6) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.6/f77caf84eb93786a749b2baa40865b9613e3eaee/asm-util-9.6.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/Dark-Vista/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Creating new SharedServiceManager(246385790)
+Creating new SharedServiceManager(1536629096)
+:setting up loom dependencies
+Applying installer data from C:\Users\Dark-Vista\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.14.21\960c8a415d93c128bfb630abbc3c7c9e1ba48637\fabric-loader-0.14.21.jar
+Found another installer JSON in (C:\Users\Dark-Vista\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.14.21\960c8a415d93c128bfb630abbc3c7c9e1ba48637\fabric-loader-0.14.21.jar), ignoring
+Could not find refmap definition, will be using default name: PvPCorePlus-refmap.json
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: PvPCorePlus-refmap.json
+Closing SharedServiceManager(1536629096)
+All projects evaluated.
+Task name matched 'build'
+Selected primary task 'build' from project :
+Tasks to be executed: [task ':compileJava', task ':processResources', task ':classes', task ':jar', task ':remapJar', task ':sourcesJar', task ':remapSourcesJar', task ':assemble', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test', task ':validateAccessWidener', task ':check', task ':build']
+Tasks that were excluded: []
+Resolve mutations for :compileJava (Thread[Execution worker,5,main]) started.
+:compileJava (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :compileJava FAILED
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Task ':compileJava' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':compileJava'.
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot'.
+Compiling with JDK Java compiler API.
+C:\Users\Dark-Vista\PvPCorePlus\src\main\java\com\pvpcore\client\integration\ModMenuIntegration.java:3: error: package com.terraformersmc.modmenu.api does not exist
+import com.terraformersmc.modmenu.api.ConfigScreenFactory;
+                                     ^
+C:\Users\Dark-Vista\PvPCorePlus\src\main\java\com\pvpcore\client\integration\ModMenuIntegration.java:4: error: package com.terraformersmc.modmenu.api does not exist
+import com.terraformersmc.modmenu.api.ModMenuApi;
+                                     ^
+C:\Users\Dark-Vista\PvPCorePlus\src\main\java\com\pvpcore\client\integration\ModMenuIntegration.java:7: error: cannot find symbol
+public class ModMenuIntegration implements ModMenuApi {
+                                           ^
+  symbol: class ModMenuApi
+C:\Users\Dark-Vista\PvPCorePlus\src\main\java\com\pvpcore\client\integration\ModMenuIntegration.java:9: error: cannot find symbol
+    public ConfigScreenFactory<?> getModConfigScreenFactory() {
+           ^
+  symbol:   class ConfigScreenFactory
+  location: class ModMenuIntegration
+4 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 1s
+1 actionable task: 1 executed
+Watched directory hierarchies: [C:\Users\Dark-Vista\PvPCorePlus]

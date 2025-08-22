@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpcoreplus",
+  "version": "1.0.0",
+  "name": "PvPCorePlus",
+  "description": "A PvP module for Minecraft",
+  "authors": ["DarkVista"],
+  "contact": {
+    "sources": "https://github.com/deinname/pvpcoreplus"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.pvpcore.PvPCorePlus"
+    ],
+    "client": [
+      "com.pvpcore.client.PvPCorePlusClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "1.20.1"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

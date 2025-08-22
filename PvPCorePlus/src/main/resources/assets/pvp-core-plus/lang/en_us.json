@@ -1,0 +1,62 @@
+{
+  "pvpcore.title": "PvP Core+",
+  "pvpcore.description": "The Ultimate Modular PvP Client for Fabric",
+  
+  "key.pvpcore.openmenu": "Open PvP Control Center",
+  "category.pvpcore.general": "PvP Core+",
+  
+  "pvpcore.gui.control_center": "PvP Control Center",
+  "pvpcore.gui.mods_manager": "Mods Manager",
+  "pvpcore.gui.config_editor": "Config Editor",
+  "pvpcore.gui.performance_stats": "Performance Stats",
+  "pvpcore.gui.testing_arena": "Testing Arena",
+  
+  "pvpcore.gui.search_mods": "Search mods...",
+  "pvpcore.gui.showing_mods": "Showing %d of %d mods",
+  "pvpcore.gui.mod_enabled": "●",
+  "pvpcore.gui.mod_disabled": "○",
+  "pvpcore.gui.mod_favorite": "★",
+  "pvpcore.gui.mod_experimental": "🧪",
+  
+  "pvpcore.gui.performance.fps": "FPS: %d",
+  "pvpcore.gui.performance.ping": "Ping: %dms",
+  "pvpcore.gui.performance.tps": "TPS: %d",
+  "pvpcore.gui.performance.memory": "Memory: %s",
+  "pvpcore.gui.performance.status": "Status: %s",
+  
+  "pvpcore.gui.performance.status.excellent": "Excellent",
+  "pvpcore.gui.performance.status.good": "Good",
+  "pvpcore.gui.performance.status.fair": "Fair",
+  "pvpcore.gui.performance.status.poor": "Poor",
+  
+  "pvpcore.gui.config.coming_soon": "Features coming soon:",
+  "pvpcore.gui.config.live_editing": "• Live configuration editing",
+  "pvpcore.gui.config.mod_settings": "• Mod-specific settings",
+  "pvpcore.gui.config.presets": "• Configuration presets",
+  "pvpcore.gui.config.import_export": "• Import/Export configurations",
+  
+  "pvpcore.gui.testing.experimental": "🧪 Testing Arena - Experimental Features",
+  "pvpcore.gui.testing.description": "This is where you can test cutting-edge PvP tools",
+  "pvpcore.gui.testing.tools": "Experimental Tools:",
+  "pvpcore.gui.testing.click_pattern": "• Click Pattern Visualizer",
+  "pvpcore.gui.testing.cps_smoothing": "• CPS Smoothing",
+  "pvpcore.gui.testing.latency": "• Real-time Latency Interpolator",
+  "pvpcore.gui.testing.hit_registration": "• Hit Registration Analyzer",
+  "pvpcore.gui.testing.knockback": "• Knockback Prediction",
+  "pvpcore.gui.testing.combo": "• Combo Counter",
+  
+  "pvpcore.gui.testing.warning": "⚠️ Warning: These features are experimental",
+  "pvpcore.gui.testing.warning_desc": "They may not work perfectly and could change",
+  
+  "pvpcore.gui.testing.future": "Coming in future updates:",
+  "pvpcore.gui.testing.hitbox": "• Advanced hitbox visualization",
+  "pvpcore.gui.testing.stats": "• PvP statistics tracking",
+  "pvpcore.gui.testing.replay": "• Replay analysis tools",
+  "pvpcore.gui.testing.scenarios": "• Custom PvP scenarios",
+  
+  "pvpcore.gui.close": "Close",
+  "pvpcore.gui.apply": "Apply",
+  "pvpcore.gui.reset": "Reset",
+  "pvpcore.gui.save": "Save",
+  "pvpcore.gui.cancel": "Cancel"
+}
